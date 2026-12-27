@@ -1,12 +1,10 @@
-# Nullnet
-
+# IroncladStack
 Air-gapped cloud platform and PaaS alternative to Cozystack.
 
 ## Overview
 
 Nullnet is a free, open-source platform for building clouds in fully air-gapped environments. It transforms bare metal servers into an intelligent system with a simple REST API for spawning Kubernetes clusters, Database-as-a-Service, virtual machines, load balancers, HTTP caching services, and other services with ease.
-
-Designed from the ground up for zero external connectivity, Nullnet targets regulated industries (defense, finance, healthcare) where internet access is restricted or prohibited.
+Designed from the ground up for zero external connectivity, IroncladStack targets regulated industries (defense, finance, healthcare) where internet access is restricted or prohibited.
 
 ## Core Differentiators
 
@@ -73,8 +71,7 @@ Designed from the ground up for zero external connectivity, Nullnet targets regu
     - Extensive local documentation and examples.
 
 ## Strategic Edge
-
-Nullnet treats air-gapping as the primary design constraint, not an afterthought. Every component is fully self-contained, signed, and upgradeable via offline media. This targets regulated industries where Cozystack's current model falls short.
+IroncladStack treats air-gapping as the primary design constraint, not an afterthought. Every component is fully self-contained, signed, and upgradeable via offline media. This targets regulated industries where Cozystack's current model falls short.
 
 ## License
 
