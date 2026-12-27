@@ -2,7 +2,7 @@
 
 <img src="doc/images/logo.png" alt="drawing" width="200"/>
 
-Air-gapped cloud platform and PaaS alternative to Cozystack.
+Air-gapped cloud platform and PaaS solution.
 ## Overview
 IroncladStack is a free, open-source platform for building clouds in fully air-gapped environments. It transforms bare metal servers into an intelligent system with a simple REST API for spawning Kubernetes clusters, Database-as-a-Service, virtual machines, load balancers, HTTP caching services, and other services with ease.
 Designed from the ground up for zero external connectivity, IroncladStack targets regulated industries (defense, finance, healthcare) where internet access is restricted or prohibited.
@@ -24,6 +24,6 @@ Designed from the ground up for zero external connectivity, IroncladStack target
 | 13 | **AI/ML Workload Suite** | Model registry, experiment tracking, and MLOps pipelines (KubeFlow-like but fully offline). GPU scheduling with NVIDIA/AMD driver bundling and air-gapped CUDA toolkit distribution. |
 | 14 | **Simple API & Ecosystem** | Intuitive REST API and Terraform provider. Community plugin SDK for adding new services without core code changes. Extensive local documentation and examples. |
 ## Strategic Edge
-IroncladStack treats air-gapping as the primary design constraint, not an afterthought. Every component is fully self-contained, signed, and upgradeable via offline media. This targets regulated industries where Cozystack's current model falls short.
+IroncladStack treats air-gapping as the primary design constraint, not an afterthought. Every component is fully self-contained, signed, and upgradeable via offline media. This targets regulated industries where existing cloud-native models fall short.
 ## License
 Apache 2.0
