@@ -1,10 +1,12 @@
 # IroncladStack
+
+<img src="doc/images/logo.png" alt="drawing" width="200"/>
+
 Air-gapped cloud platform and PaaS alternative to Cozystack.
 ## Overview
 IroncladStack is a free, open-source platform for building clouds in fully air-gapped environments. It transforms bare metal servers into an intelligent system with a simple REST API for spawning Kubernetes clusters, Database-as-a-Service, virtual machines, load balancers, HTTP caching services, and other services with ease.
 Designed from the ground up for zero external connectivity, IroncladStack targets regulated industries (defense, finance, healthcare) where internet access is restricted or prohibited.
 ## Features
-
 | # | Feature | Description |
 |---|---------|-------------|
 | 1 | **Zero-Touch Air-Gapped Bootstrap** | One-command installation requiring zero external connectivity. Pre-seeded certificates, internal CA, and DNS resolution configured entirely offline. No dependency on external package registries or cloud-init during initial setup. |
